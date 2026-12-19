@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Aritra
 
-<!--
-**aritra6150-web/aritra6150-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build premium websites with working backends for growing businesses, from real estate and clinics to local brands and creators. Every enquiry form I build actually lands in the owner's inbox.
 
-Here are some ideas to get you started:
+### What I work with
+Framer · Figma · AI design tools · Google Apps Script · Google Sheets · n8n · HTML, CSS, JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Recent builds
+**Urban Crest Living:** a luxury real estate website with site-visit and enquiry forms connected to Google Sheets and instant email alerts.
+
+**Hospital website:** OPD appointment booking, a doctor finder and an emergency enquiry form, with bookings saved to a sheet.
+
+**Lead capture backend:** website form to Google Sheet to email alert, with no monthly fees.
+
+### Right now
+Studying B.Tech in Computer Science and practising C++ and DSA.
+
+### Let's talk
+Email: aritra6150@gmail.com · Instagram: [@ari_tra_007](https://www.instagram.com/ari_tra_007/)
